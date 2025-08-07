@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+youtube_data/
+youtube_video_details.csv
+
